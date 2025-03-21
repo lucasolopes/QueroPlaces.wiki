@@ -39,13 +39,7 @@ cd quero-places
 # Inicie os serviços com Docker
 docker-compose up -d
 </code></pre>
-<h2>🤝 Como Contribuir</h2>
-<ol>
-<li>Faça um Fork do repositório</li>
-<li>Crie uma branch para sua feature</li>
-<li>Commit suas mudanças</li>
-<li>Abra um Pull Request</li>
-</ol>
+
 <h2>🛡️ Princípios do Projeto</h2>
 <ul>
 <li><strong>Precisão</strong>: Dados sempre atualizados</li>
